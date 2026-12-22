@@ -45,6 +45,11 @@ export default {
         rose: {
           DEFAULT: '#BE123C',
         },
+        emerald: {
+          DEFAULT: '#059669',
+          light: '#D1FAE5',
+          600: '#047857',
+        },
       },
       borderColor: {
         gray: {

@@ -44,6 +44,13 @@ export const Navbar: React.FC = () => {
       accent: 'text-amber',
     },
     {
+      path: '/products#energy-infrastructure',
+      label: 'GridWitness',
+      sub: 'Energy & Infrastructure · OSFI B-15 Carbon Telemetry',
+      icon: '⚡',
+      accent: 'text-emerald',
+    },
+    {
       path: '/products/consultline',
       label: 'ConsultLine',
       sub: 'Professional Services · Phone Intake & Paid Consultations',

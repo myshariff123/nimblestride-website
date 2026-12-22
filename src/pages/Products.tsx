@@ -8,8 +8,8 @@ export const Products: React.FC = () => {
     <>
       <SEOHelmet
         title="Our Products — Regulated Platforms & Productivity Tools"
-        description="NimbleStride's product portfolio: ClearBind (Insurance) and ClearMRM (Banking & Finance, OSFI E-23), plus productivity tools Cadence (agile delivery) and CustomTask (back-office automation), the ClearBid public-sector bid-compliance tool, Canadian Mortgage Finder, and ConsultLine for immigration consultants. A division of MGR Infotech, Moose Jaw, SK."
-        keywords="ClearBind InsurTech, ClearMRM OSFI E-23, Cadence agile, CustomTask automation, ClearBid RFP compliance, Canadian Mortgage Finder, ConsultLine RCIC software, MGR Infotech, NimbleStride products, Canadian software"
+        description="NimbleStride's product portfolio: ClearBind (Insurance), ClearMRM (Banking & Finance, OSFI E-23) and GridWitness (Energy & Infrastructure, OSFI B-15 carbon telemetry), plus productivity tools Cadence (agile delivery) and CustomTask (back-office automation), the ClearBid public-sector bid-compliance tool, Canadian Mortgage Finder, and ConsultLine for immigration consultants. A division of MGR Infotech, Moose Jaw, SK."
+        keywords="ClearBind InsurTech, ClearMRM OSFI E-23, GridWitness OSFI B-15, carbon telemetry Canada, Cadence agile, CustomTask automation, ClearBid RFP compliance, Canadian Mortgage Finder, ConsultLine RCIC software, MGR Infotech, NimbleStride products, Canadian software"
         canonicalUrl="https://nimblestride.ca/products"
         path="/products"
       />
@@ -195,6 +195,92 @@ export const Products: React.FC = () => {
                 <Link to="/contact" state={{ contactType: 'clearmrm' }} className="bg-amber text-white px-4 py-2 rounded-md text-sm font-bold hover:bg-amber-600 transition-colors">
                   Request Access
                 </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── PRODUCT 3: GridWitness (Energy & Infrastructure) ─────────────── */}
+      <section id="energy-infrastructure" className="bg-white py-14 md:py-20 scroll-mt-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <div>
+              <div className="flex items-center gap-3 mb-4">
+                <span className="text-4xl">⚡</span>
+                <div>
+                  <div className="eyebrow text-emerald">Energy &amp; Infrastructure · ESG RegTech · Live</div>
+                  <h2 className="text-body">GridWitness</h2>
+                </div>
+              </div>
+              <p className="text-secondary text-lg leading-relaxed mb-6">
+                Hardware-verified carbon telemetry for Canadian data centres and financial institutions.
+                GridWitness seals every power-draw reading into an immutable cryptographic ledger, pulls live
+                grid carbon intensity from Alberta's AESO, and generates one-click, examiner-ready PDF evidence
+                packages for regulators and auditors.
+              </p>
+              <p className="text-secondary leading-relaxed mb-8">
+                Built for OSFI B-15 climate-risk disclosure and Bill C-59 "greenwashing" substantiation, with
+                Scope 1 / 2 / 3 accounting, carbon-budget breach alerts, and a Merkle-SHA-256 chain of custody
+                written to WORM-locked storage (7-year retention). Runs entirely on Canadian sovereign cloud
+                (AWS ca-central-1).
+              </p>
+
+              <div className="flex gap-4 flex-wrap">
+                <a
+                  href="https://www.gridwitness.ca"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary inline-flex items-center gap-2"
+                >
+                  Visit gridwitness.ca
+                  <ArrowRight size={16} />
+                </a>
+                <Link to="/contact" className="btn-secondary inline-flex items-center gap-2">
+                  Talk to Us
+                  <ArrowRight size={16} />
+                </Link>
+              </div>
+            </div>
+
+            <div className="space-y-4">
+              <div className="card p-6 border-l-4 border-emerald">
+                <h3 className="font-bold text-body mb-3">Platform Capabilities (Production)</h3>
+                <ul className="space-y-2 text-sm text-secondary">
+                  {[
+                    'WORM-sealed telemetry ledger — append-only power/carbon records, oracle-computed',
+                    'Live AESO grid carbon intensity + pool price (with other-region panel: BC, ON, QC)',
+                    'Scope 1 / 2 / 3 accounting — direct entry, BMS webhook (REST/Modbus/MQTT), AWS cloud carbon',
+                    'Carbon-budget engine — tCO₂e ceilings, burn rate, projected-breach date, threshold alerts',
+                    'OSFI Evidence Package PDF — 9 sections, B-15 matrix, Bill C-59 safe harbour, ISO 14064-1',
+                    'Merkle SHA-256 chain of custody → S3 Object Lock (COMPLIANCE, 7-year retention)',
+                    'Incident manager — grid-stress & budget-breach incidents with full audit trail',
+                    'Multi-tenant SSO (AWS Cognito), self-serve onboarding, hashed API keys, agent scripts',
+                  ].map((f) => (
+                    <li key={f} className="flex gap-2">
+                      <CheckCircle2 size={14} className="text-emerald flex-shrink-0 mt-0.5" />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="grid grid-cols-3 gap-3 text-center text-sm">
+                {['🇨🇦 OSFI B-15', '⚖️ Bill C-59', '🔗 WORM Ledger'].map((f) => (
+                  <div key={f} className="bg-emerald/10 border border-emerald/20 rounded-lg p-3 font-medium text-emerald text-xs">
+                    {f}
+                  </div>
+                ))}
+              </div>
+
+              <div className="bg-emerald/10 border border-emerald/20 rounded-lg p-4 flex items-center justify-between">
+                <div>
+                  <p className="text-sm font-bold text-emerald">Status: Live — Production</p>
+                  <p className="text-xs text-secondary mt-0.5">Available at gridwitness.ca · Onboarding data-centre &amp; FRFI pilots</p>
+                </div>
+                <a href="https://www.gridwitness.ca" target="_blank" rel="noopener noreferrer" className="bg-emerald text-white px-4 py-2 rounded-md text-sm font-bold hover:bg-emerald-600 transition-colors">
+                  Open Platform
+                </a>
               </div>
             </div>
           </div>
