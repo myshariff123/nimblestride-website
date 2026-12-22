@@ -38,6 +38,13 @@ const ACCENT = {
     hoverBorder: 'hover:border-green-dark',
     dot: 'bg-green-dark',
   },
+  emerald: {
+    text: 'text-emerald',
+    iconWrap: 'bg-emerald/10 text-emerald',
+    chip: 'bg-emerald/10 text-emerald',
+    hoverBorder: 'hover:border-emerald',
+    dot: 'bg-emerald',
+  },
   indigo: {
     text: 'text-indigo',
     iconWrap: 'bg-indigo/10 text-indigo',
@@ -81,6 +88,16 @@ const DOMAINS = [
     chips: ['OSFI E-23', 'Model Risk', 'All FRFIs'],
     accent: 'amber' as const,
     to: '/products#banking-finance',
+  },
+  {
+    icon: '⚡',
+    name: 'Energy & Infrastructure',
+    tagline: 'Hardware-verified carbon telemetry for data centres & FRFIs',
+    problem:
+      'OSFI B-15 and Bill C-59 require climate disclosures a spreadsheet can\u2019t defend. GridWitness seals every power-draw reading into an immutable cryptographic ledger, tracks live AESO grid carbon, and generates examiner-ready evidence packages — Scope 1/2/3, carbon budgets, and a WORM chain of custody.',
+    chips: ['OSFI B-15', 'Bill C-59', 'WORM Ledger'],
+    accent: 'emerald' as const,
+    to: '/products#energy-infrastructure',
   },
 ];
 
@@ -212,12 +229,12 @@ export const Home: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-3xl md:text-4xl font-bold text-teal mb-1">2</div>
+              <div className="text-3xl md:text-4xl font-bold text-teal mb-1">3</div>
               <p className="text-navy-200 text-sm font-medium">Regulated Domains</p>
-              <p className="text-navy-300 text-xs mt-1">Insurance · Banking &amp; Finance</p>
+              <p className="text-navy-300 text-xs mt-1">Insurance · Banking · Energy</p>
             </div>
             <div>
-              <div className="text-3xl md:text-4xl font-bold text-teal mb-1">6</div>
+              <div className="text-3xl md:text-4xl font-bold text-teal mb-1">8</div>
               <p className="text-navy-200 text-sm font-medium">Platforms &amp; Tools</p>
               <p className="text-navy-300 text-xs mt-1">Across regulated, productivity &amp; fintech</p>
             </div>
@@ -247,7 +264,7 @@ export const Home: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {DOMAINS.map((d) => {
               const a = ACCENT[d.accent];
               return (
